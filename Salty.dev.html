@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saltys Development Portfolio</title>
+  <style>
+    :root {
+      --primary: #cfd5df; /* colors inspired by avatar */
+      --secondary: #8fa3b8;
+      --dark: #1e1f26;
+      --accent: #e5e5e5;
+    }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--dark);
+      color: white;
+    }
+    header {
+      background: var(--secondary);
+      padding: 25px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 42px;
+      color: white;
+    }
+    nav {
+      background: var(--primary);
+      display: flex;
+      justify-content: center;
+      padding: 12px;
+      gap: 25px;
+    }
+    nav a {
+      color: black;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 18px;
+    }
+    .section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+      background: #2a2c34;
+      border-radius: 16px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    }
+    .avatar {
+      width: 180px;
+      display: block;
+      margin: 0 auto 20px auto;
+      border-radius: 15px;
+    }
+    h2 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+    ul li {
+      margin-bottom: 8px;
+      font-size: 18px;
+    }
+    /* Animations */
+    .fade-in { opacity: 0; animation: slideIn 0.9s ease-out forwards; }
+    @keyframes slideIn { from { opacity: 0; transform: translateX(-80px) scale(0.9);} to { opacity: 1; transform: translateX(0) scale(1);} }
+
+    .section:hover { box-shadow: 0 0 25px rgba(255,255,255,0.25); transition: 0.4s; transform: translateY(-6px); }
+
+    nav a:hover { transform: scale(1.15); transition: 0.25s; }
+    .card-hover:hover { transform: translateY(-5px); transition: 0.3s; } { transform: scale(1.08); transition: 0.2s; }
+    .card-hover:hover { transform: translateY(-5px); transition: 0.3s; }
+    /* Animations */
+    .fade-in { opacity: 0; animation: slideIn 0.9s ease-out forwards; }
+    @keyframes slideIn { from { opacity: 0; transform: translateX(-80px) scale(0.9);} to { opacity: 1; transform: translateX(0) scale(1);} }
+
+    .section:hover { box-shadow: 0 0 25px rgba(255,255,255,0.25); transition: 0.4s; transform: translateY(-6px); }
+
+    nav a:hover { transform: scale(1.15); transition: 0.25s; }
+    .card-hover:hover { transform: translateY(-5px); transition: 0.3s; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Saltys Development</h1>
+    <p>Your trusted Roblox developer & systems creator</p>
+  </header>
+
+  <nav>
+    <a href="#about">About Me</a>
+    <a href="#projects">Projects</a>
+    <a href="#payments">Payments</a>
+  </nav>
+
+  <section class="section fade-in" id="about">
+    
+    <h2>About Me</h2>
+    <p>
+      Hey! I'm <strong>Salty</strong>, a Roblox developer who specializes in 
+      scripting, building and gameplay systems. I combine clean design
+      with optimized systems to create smooth and modern experiences.
+    </p>
+    <p>
+      I’ve worked on various projects ranging from map builds, assets
+      and custom tool frameworks. Quality and communication are my top priorities.  You can find just some of my builds on the bottom of the page :)
+    </p>
+  </section>
+
+  <section class="section fade-in" id="projects">
+    <h2>Abilitys</h2>
+    <ul>
+      <li><strong>Advanced UI System</strong> – Modern responsive UI with animations</li>
+      <li><strong>Combat Framework</strong> – Fast, optimized weapon + hit registration system</li>
+      <li><strong>Simulator Core System</strong> – Data saving, rewards, progression</li>
+      <li><strong>Custom Tools & Abilities</strong> – Dash, teleport, FX, abilities</li>
+    </ul>
+  </section>
+
+  <section class="section fade-in" id="payments">
+    <h2>Payments</h2>
+    <p>I accept the following payment methods:</p>
+    <ul>
+    <li>🔷 Robux (Taxed & DevEx‑safe)</li>
+    </ul>
+    <p>Prices vary depending on complexity — message me for quotes.</p>
+  </section>
+
+  <section class="section fade-in" id="maps">
+    <h2>Maps & Assets</h2>
+    <p>Here is some of my maps and assets I have worked on in the past!</p>
+    <p> Maps</p>
+<img src="map1.JPEG" alt="map1.JEPG" width="600"> 
+<img src="map2.JPEG" alt="map2.JEPG" width="600">
+<img src="map3.JPEG" alt="map3.JEPG" width="600">
+<img src="map4.JPEG" alt="map4.JEPG" width="600">
+<p> Assets</p> 
+<img src="asset1.JPEG" alt="asset1.JEPG" width="600">
+<img src="asset2.JPEG" alt="asset2.JEPG" width="600">
+<img src="asset3.JPEG" alt="asset3.JEPG" width="600"> 
+<p> Questions? Dm SaltyStudios on Discord! </section>
+
+</body>
+</html>
